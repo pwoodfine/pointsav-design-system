@@ -74,6 +74,9 @@ from lib_canonical_id import EXTENSION_NAMESPACE  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 VAULT = ROOT / "dtcg-vault"
 GENERATOR_VERSION = 2
+# Shape version of the exported files. Bump by hand only when a consumer-visible shape breaks
+# (renamed or removed key, changed meaning). Not a release number.
+FORMAT_VERSION = 1
 
 SOURCE_FILES = [
     VAULT / "tokens" / "primitive.json",
@@ -257,11 +260,17 @@ def main():
         json.dumps({"families": families}, indent=2, ensure_ascii=False) + "\n"
     )
 
+    files = {
+        name: hashlib.sha256((exports_dir / name).read_bytes()).hexdigest()
+        for name in ("token-families.json", "tokens.css", "tokens.full.json")
+    }
     manifest = {
+        "formatVersion": FORMAT_VERSION,
         "generatorVersion": GENERATOR_VERSION,
         "leafCount": len(leaves),
         "familyCount": len(families),
         "contentHash": content_hash(export),
+        "files": files,
         "generatedFrom": sorted(str(p.relative_to(ROOT)) for p in SOURCE_FILES),
     }
     (exports_dir / "tokens.manifest.json").write_text(
