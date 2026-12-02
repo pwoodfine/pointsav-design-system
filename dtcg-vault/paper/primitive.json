@@ -873,7 +873,7 @@
         },
         "org-chart-role-green": {
           "$value": "#54924E",
-          "$description": "Org-chart-print role band -- from the Mexico FIBRA prospectus reference (Woodfine ownership chain role, consumer-assigned per document). NOT the same as theme-woodfine.css's --wf-green (#198038, the separate Client A chart family's own role color) -- two different real charts, two different real role-color choices.",
+          "$description": "Org-chart-print role band. A reference default for one role; the role-to-colour mapping is assigned per document by the consumer.",
           "$extensions": {
             "com.pointsav.tokens": {
               "id": "--ps-paper-primitive-color-org-chart-role-green",
@@ -938,7 +938,7 @@
         },
         "org-chart-role-vehicle": {
           "$value": "#EAB308",
-          "$description": "Org-chart-print vehicle/trust role (dashed oval shape) -- Mexico FIBRA reference. Matches theme-woodfine.css's --wf-yellow (corrected 2026-07-30) by coincidence of both tracing to the same org-chart palette family, not a forced alias.",
+          "$description": "Org-chart-print vehicle or trust role (dashed oval shape). A reference default; the role-to-colour mapping is assigned per document by the consumer.",
           "$extensions": {
             "com.pointsav.tokens": {
               "id": "--ps-paper-primitive-color-org-chart-role-vehicle",

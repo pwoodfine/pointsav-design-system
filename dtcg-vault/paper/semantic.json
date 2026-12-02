@@ -2817,7 +2817,7 @@
         }
       },
       "org-chart": {
-        "$description": "org-chart-print -- print/PDF-safe corporate-relationship diagram (box-and-arrow, percentage-labeled edges) for WeasyPrint-rendered securities documents. Generalized from the Mexico FIBRA prospectus org chart (project-documents, 2026-07-22/23). Role colors are the Mexico reference implementation's own real values, shipped as this component's defaults -- oq-4 (should project-design ratify one canonical role-color legend across all DHS jurisdictions, or leave it per-document) resolved as: per-document consumer-assigned. A new jurisdiction's chart may override its own role-to-color mapping without needing new tokens; the role-* class names are structural (which role band a node belongs to), not literally locked to these exact hexes. Deliberately distinct from theme-woodfine.css's --wf-* chart palette (a different real chart family, the Client A org-charts, with its own separately-approved role colors) -- confirmed two different real deliverables, not drift, during the 2026-07-30 chart-color reconciliation.",
+        "$description": "org-chart-print -- print/PDF-safe corporate-relationship diagram (box-and-arrow, percentage-labeled edges) for WeasyPrint-rendered securities documents. Role colors are reference defaults shipped with this component; the mapping is assigned per document by the consumer. A new jurisdiction's chart may override its own role-to-color mapping without needing new tokens; the role-* class names are structural (which role band a node belongs to), not literally locked to these exact hexes.",
         "canvas-width": {
           "$value": "{paper.primitive.org-chart.canvas-width}",
           "$type": "dimension",

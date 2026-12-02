@@ -3,11 +3,11 @@
   "generatorVersion": 2,
   "leafCount": 645,
   "familyCount": 47,
-  "contentHash": "22b04d232ad1322f66df4e10eb23ef9803348fcb1de23514b66f8cec95359135",
+  "contentHash": "84f0874cf30a429d7f08c0bdaa2eea425a58a5673a63d1442c44eceea0401677",
   "files": {
     "token-families.json": "c3eef720edacbc4a63b2eff5c68a636cf068f436bb94043cbf9399f6f90383d4",
     "tokens.css": "11a0563062fddb709ce4c1dc18690bb5bb5f29d19072b5e332a703a3acbc9ce3",
-    "tokens.full.json": "9f2610e34c4431e5bfbec4d5f4ea90cbd9a3febcf67f2ae9e8436a527b66720f"
+    "tokens.full.json": "921040f7b76aba723dbff69e95283dcdb994b7e0e517dbb6a9547187c9d969da"
   },
   "generatedFrom": [
     "dtcg-vault/paper/primitive.json",

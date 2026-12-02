@@ -3841,7 +3841,7 @@
         },
         "org-chart-role-green": {
           "$value": "#54924E",
-          "$description": "Org-chart-print role band -- from the Mexico FIBRA prospectus reference (Woodfine ownership chain role, consumer-assigned per document). NOT the same as theme-woodfine.css's --wf-green (#198038, the separate Client A chart family's own role color) -- two different real charts, two different real role-color choices.",
+          "$description": "Org-chart-print role band. A reference default for one role; the role-to-colour mapping is assigned per document by the consumer.",
           "$extensions": {
             "com.pointsav.tokens": {
               "id": "--ps-paper-primitive-color-org-chart-role-green",
@@ -3906,7 +3906,7 @@
         },
         "org-chart-role-vehicle": {
           "$value": "#EAB308",
-          "$description": "Org-chart-print vehicle/trust role (dashed oval shape) -- Mexico FIBRA reference. Matches theme-woodfine.css's --wf-yellow (corrected 2026-07-30) by coincidence of both tracing to the same org-chart palette family, not a forced alias.",
+          "$description": "Org-chart-print vehicle or trust role (dashed oval shape). A reference default; the role-to-colour mapping is assigned per document by the consumer.",
           "$extensions": {
             "com.pointsav.tokens": {
               "id": "--ps-paper-primitive-color-org-chart-role-vehicle",
@@ -8214,7 +8214,7 @@
         }
       },
       "org-chart": {
-        "$description": "org-chart-print -- print/PDF-safe corporate-relationship diagram (box-and-arrow, percentage-labeled edges) for WeasyPrint-rendered securities documents. Generalized from the Mexico FIBRA prospectus org chart (project-documents, 2026-07-22/23). Role colors are the Mexico reference implementation's own real values, shipped as this component's defaults -- oq-4 (should project-design ratify one canonical role-color legend across all DHS jurisdictions, or leave it per-document) resolved as: per-document consumer-assigned. A new jurisdiction's chart may override its own role-to-color mapping without needing new tokens; the role-* class names are structural (which role band a node belongs to), not literally locked to these exact hexes. Deliberately distinct from theme-woodfine.css's --wf-* chart palette (a different real chart family, the Client A org-charts, with its own separately-approved role colors) -- confirmed two different real deliverables, not drift, during the 2026-07-30 chart-color reconciliation.",
+        "$description": "org-chart-print -- print/PDF-safe corporate-relationship diagram (box-and-arrow, percentage-labeled edges) for WeasyPrint-rendered securities documents. Role colors are reference defaults shipped with this component; the mapping is assigned per document by the consumer. A new jurisdiction's chart may override its own role-to-color mapping without needing new tokens; the role-* class names are structural (which role band a node belongs to), not literally locked to these exact hexes.",
         "canvas-width": {
           "$value": "{paper.primitive.org-chart.canvas-width}",
           "$type": "dimension",
